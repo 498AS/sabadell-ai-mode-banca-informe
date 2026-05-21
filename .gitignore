@@ -1,0 +1,13 @@
+# Plaintext informe (sensible, no subir al repo público)
+report.html
+*.bak
+
+# Carpeta de trabajo con vídeos originales sin optimizar
+media/
+
+# Scripts de cifrado y payload (interno)
+scripts/
+
+# OS
+.DS_Store
+Thumbs.db
